@@ -27,15 +27,19 @@ Os contratos de domínio e especificações técnicas estão versionados no dire
 
 ---
 
-## 🗺️ Roadmap de Módulos (Fase 1: SDD & Planejamento)
+## 🗺️ Roadmap de Módulos 
 
+
+### Fase 1: SDD & Planejamento (feito)
 - [x] **Módulo 1: Identidade, IAM e Perfis**
   * Cadastro de usuários, organizações (oficinas/lojas) e controle de acesso baseado em papéis (RBAC).
 - [x] **Módulo 2: Catálogo, Anúncios e Compatibilidade Canônica**
   * Desacoplamento `PRODUCT` vs. `LISTING`, modelo canônico de veículos e busca relacional com herança de compatibilidade.
 - [x] **Módulo 3: Pedidos, Itens e Concorrência de Estoque**
-  * Ciclo de vida transacional de `ORDER`, histórico imutável de preços e prevenção de *overselling* via lock pessimista (`SELECT ... FOR UPDATE`).
+  * Ciclo de vida transacional de `ORDER`, histórico imutável de preços (`unit_price`) e prevenção de *overselling* via lock pessimista (`SELECT ... FOR UPDATE`).
 - [x] **Módulo 4: Contratos de API & Schemas (Fase Atual)**
   * Endpoints RESTful, validação com Pydantic V2, matriz de autorização e padronização RFC 7807 (*Problem Details*).
+
+### Fase 2: Setup de Infraestrutura & Banco 
 - [ ] **Módulo 5: Setup de Infraestrutura & Banco**
   * Docker Compose (FastAPI + MySQL 8), inicialização do SQLAlchemy e versionamento com Alembic
