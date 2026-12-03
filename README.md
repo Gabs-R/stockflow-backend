@@ -35,7 +35,7 @@ Os contratos de domínio e especificações técnicas estão versionados no dire
   * Desacoplamento `PRODUCT` vs. `LISTING`, modelo canônico de veículos e busca relacional com herança de compatibilidade.
 - [x] **Módulo 3: Pedidos, Itens e Concorrência de Estoque**
   * Ciclo de vida transacional de `ORDER`, histórico imutável de preços e prevenção de *overselling* via lock pessimista (`SELECT ... FOR UPDATE`).
-- [ ] **Módulo 4: Contratos de API & Schemas (Fase Atual)**
+- [x] **Módulo 4: Contratos de API & Schemas (Fase Atual)**
   * Endpoints RESTful, validação com Pydantic V2, matriz de autorização e padronização RFC 7807 (*Problem Details*).
 - [ ] **Módulo 5: Setup de Infraestrutura & Banco**
-  * Docker Compose (FastAPI + MySQL 8), inicialização do SQLAlchemy e versionamento com Alembic.
+  * Docker Compose (FastAPI + MySQL 8), inicialização do SQLAlchemy e versionamento com Alembic
